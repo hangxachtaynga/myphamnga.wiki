@@ -51,5 +51,5 @@ Mình sẽ tạo tài khoản và gửi lại cho bạn. Sau đó bạn có th�
 
 ĐÓNG GÓP BÀI VIẾT
 
-Bạn muốn gửi bài viết hữu ích của mình để đăng trên hocweb.com.vn  nhưng không muốn đăng ký, hoặc không muốn người khác biết về bạn. Bạn hãy gửi bài viết về địa chỉ hocweb.com.vn@gmail.com.  Mình có thể để tên bạn hoặc tên website ở cuối bài viết nếu bạn muốn.
-[Tuyển cộng tác viên viết bài cho học web](http://hocweb.com.vn/tuyen-cong-tac-vien-viet-bai-cho-hoc-web-duoc-tang-hosting/)
+Bạn muốn gửi bài viết hữu ích của mình để đăng trên hocweb.com.vn  nhưng không muốn đăng ký, hoặc không muốn người khác biết về bạn. Bạn hãy gửi bài viết về địa chỉ hocweb.com.vn@gmail.com.  Mình có thể để tên bạn hoặc tên website ở cuối bài viết nếu bạn muốn đóng góp cho
+[học web](http://hocweb.com.vn/tuyen-cong-tac-vien-viet-bai-cho-hoc-web-duoc-tang-hosting/)
